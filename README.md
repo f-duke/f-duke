@@ -57,5 +57,7 @@ Próximo: ruta `/health`, verificación concurrente de backends y reparto round 
 ## 📬 Contacto
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=f-duke&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F358805424%3Fv%3D4" alt="f-duke social visual" />
+  <a href="https://github.com/f-duke">
+    <img src="https://www.gitskins.com/api/section/social?username=f-duke&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F358805424%3Fv%3D4" alt="f-duke social visual" />
+  </a>
 </p>
