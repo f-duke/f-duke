@@ -42,4 +42,4 @@ Próximo: ruta `/health`, verificación de backends y soporte para más de dos b
 
 ## 📬 Contacto
 
-[LinkedIn](https://www.linkedin.com/in/TU-USUARIO)
+[LinkedIn](https://www.linkedin.com/in/frankjda)
