@@ -1,8 +1,6 @@
-# Go Load Balancer
+# Hola, soy Frank 👋
 
-**Frank D** · Go backend y Cloud/DevOps | Construyendo un load balancer desde cero | Infra, redes y automatización
-
-Aprendiendo **Go** para trabajar en **Cloud / DevOps**. Construyo herramientas de infraestructura desde cero y documento mi progreso aquí.
+Aprendiendo **Go** para trabajar en **Cloud y DevOps**. Ahora construyo un **load balancer desde cero** y documento mi progreso aquí.
 
 <p>
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
@@ -44,4 +42,4 @@ Próximo: ruta `/health`, verificación de backends y soporte para más de dos b
 
 ## 📬 Contacto
 
-[GitHub](https://github.com/f-duke)
+[LinkedIn](https://www.linkedin.com/in/TU-USUARIO)
