@@ -2,8 +2,6 @@
   <img src="https://www.gitskins.com/api/section/hero?username=f-duke&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F358805424%3Fv%3D4" alt="f-duke hero visual" />
 </p>
 
-# Hola, soy Frank D 👋
-
 Aprendiendo **Go** para trabajar en **Cloud / DevOps**. Construyo herramientas de infraestructura desde cero y documento mi progreso aquí.
 
 <p>
