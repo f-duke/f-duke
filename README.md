@@ -1,18 +1,17 @@
 # Hola, soy Frank 👋
 
-Estudio **Go** para trabajar en **Cloud y DevOps**. Ahora mismo construyo un **load balancer HTTP desde cero** y voy documentando lo que aprendo.
+Estoy aprendiendo **Go** y bases de infraestructura con el objetivo de trabajar en **Cloud / DevOps** en el futuro. Uso este espacio para practicar y guardar mis proyectos.
 
-<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+## 🛠️ Proyecto destacado
 
-## 🛠️ Proyecto actual
+- **[go-loadbalancer](https://github.com/f-duke/go-loadbalancer)**: Un balanceador de carga HTTP básico escrito en Go.
+  - Por ahora reparte peticiones por turnos (*round robin*) y se configura con variables de entorno.
+  - Siguientes pasos: agregar *health checks*, pruebas unitarias y levantarlo con Docker.
 
-**[go-loadbalancer](https://github.com/f-duke/go-loadbalancer)**: reparte peticiones HTTP entre backends por turnos (round robin) con configuración por variables de entorno.
-En desarrollo: health checks, tests y Docker.
+## Qué estoy estudiando
 
-## 🧭 Estoy aprendiendo
+Go (concurrencia y `net/http`) · Linux · Git · Docker · GitHub Actions · AWS · Terraform · Kubernetes
 
-Go · HTTP y concurrencia · Docker · GitHub Actions · Kubernetes · AWS y Terraform
+## Contacto
 
-## 📬 Contacto
-
-[LinkedIn](https://www.linkedin.com/in/frankjda) · agente007count@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/frankjda)
