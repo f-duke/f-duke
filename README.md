@@ -4,7 +4,8 @@ Estoy aprendiendo **Go** y bases de infraestructura con el objetivo de trabajar 
 
 ## 🛠️ Proyecto destacado
 
-- **[go-loadbalancer](https://github.com/f-duke/go-loadbalancer)**: Un balanceador de carga HTTP básico escrito en Go.
+- **[go-loadbalancer](https://github.com/f-duke/go-loadbalancer)**
+  - Un balanceador de carga HTTP básico escrito en Go.
   - Por ahora reparte peticiones por turnos (*round robin*) y se configura con variables de entorno.
   - Siguientes pasos: agregar *health checks*, pruebas unitarias y levantarlo con Docker.
 
