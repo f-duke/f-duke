@@ -1,18 +1,28 @@
 # Hola, soy Frank 👋
 
-Estoy aprendiendo **Go** y bases de infraestructura con el objetivo de trabajar en **Cloud / DevOps** en el futuro. Uso este espacio para practicar y guardar mis proyectos.
+Desarrollador enfocado en **Go** y fundamentos de infraestructura, construyendo mi camino hacia roles de **Cloud / DevOps**. Uso este espacio para documentar lo que practico y desarrollar proyectos desde cero.
 
-## 🛠️ Proyecto destacado
+### 🎯 Enfoque actual
+- Profundizando en **Go** (concurrencia, `net/http` y manejo de peticiones).
+- Conectando desarrollo en Go con automatización, redes y contenedores.
 
-- **[go-loadbalancer](https://github.com/f-duke/go-loadbalancer)**
-  - Un balanceador de carga HTTP básico escrito en Go.
-  - Por ahora reparte peticiones por turnos (*round robin*) y se configura con variables de entorno.
-  - Siguientes pasos: agregar *health checks*, pruebas unitarias y levantarlo con Docker.
+---
 
-## Qué estoy estudiando
+### 🛠️ Proyecto destacado
 
-Go (concurrencia y `net/http`) · Linux · Git · Docker · GitHub Actions · AWS · Terraform · Kubernetes
+#### [go-loadbalancer](https://github.com/f-duke/go-loadbalancer)
+Balanceador de carga HTTP escrito en Go para entender cómo funciona el enrutamiento de tráfico por debajo.
+- **Implementado:** Reparto de peticiones por turnos (*round-robin*) y configuración mediante variables de entorno.
+- **Próximos pasos:** *Health checks*, pruebas unitarias, scripts de prueba en Bash y contenedorización con Docker.
 
-## Contacto
+---
 
+### 🧰 Stack y herramientas
+- **Base actual:** Linux · Bash · Git
+- **Desarrollando ahora:** Go (`net/http`, concurrencia) · Docker
+- **Siguiente en la ruta:** GitHub Actions · Terraform · AWS · Kubernetes
+
+---
+
+### 📫 Contacto
 - [LinkedIn](https://www.linkedin.com/in/frankjda)
